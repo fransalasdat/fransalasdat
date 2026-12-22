@@ -2,6 +2,8 @@
 
 **Analytics Engineer · Power BI · Ingeniería de datos**
 
+[Portfolio web](https://franco-salas-data.jokeytoast8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/)
+
 Soy ingeniero industrial, especializado en Business Intelligence y analítica de datos. Combino modelado semántico, SQL y Python para transformar necesidades de negocio en información que pueda entenderse, validarse y utilizarse.
 
 Mi experiencia en BI es el punto de partida de los proyectos de este perfil: soluciones analíticas para usuarios, herramientas para documentar modelos de Power BI y plataformas de datos reproducibles.
@@ -26,4 +28,4 @@ En cada repositorio se distingue el alcance implementado de las mejoras prevista
 
 ## Contacto
 
-Córdoba, Argentina · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Casos de Power BI](https://github.com/fransalasdat/portfolio)
+Córdoba, Argentina · [Portfolio web](https://franco-salas-data.jokeytoast8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Casos de Power BI](https://github.com/fransalasdat/portfolio)
