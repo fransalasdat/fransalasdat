@@ -14,7 +14,7 @@ Mi experiencia en BI es el punto de partida de los proyectos de este perfil: sol
 | --- | --- | --- |
 | [Semantic Intelligence](https://github.com/fransalasdat/semantic-intelligence) | Documentación y revisión técnica de modelos semánticos de Power BI a partir de PBIP/TMDL, con IA opcional. | CLI Python, modelo de referencia, ejemplos de salida y pruebas automatizadas. |
 | [SalasForge](https://github.com/fransalasdat/SalasForge) | Simulación reproducible de compras, proveedores, recepciones e inventarios para desarrollar una plataforma de datos. | Generador determinístico, esquema PostgreSQL, carga transaccional y CI. Alcance actual: M0. |
-| [Portfolio de Power BI](https://github.com/fransalasdat/portfolio) | Análisis de rendimiento deportivo y seguimiento de jugadores mediante modelos semánticos e informes. | Cuatro casos, capturas, documentos y proyectos PBIP disponibles según el caso. |
+| [Portfolio de Power BI](https://github.com/fransalasdat/powerbi_portfolio) | Análisis de rendimiento deportivo y seguimiento de jugadores mediante modelos semánticos e informes. | Cuatro casos, capturas, documentos y proyectos PBIP disponibles según el caso. |
 | [Random User Data Platform](https://github.com/fransalasdat/randomuser-data-platform) | Integración de una API con mensajería, almacenamiento documental, data lake y consumo analítico. | Kafka, MongoDB, RustFS, Airflow, PostgreSQL y conexión local de Power BI. |
 
 ## Áreas de trabajo
@@ -28,4 +28,4 @@ En cada repositorio se distingue el alcance implementado de las mejoras prevista
 
 ## Contacto
 
-Córdoba, Argentina · [Portfolio web](https://franco-salas-data.jokeytoast8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Casos de Power BI](https://github.com/fransalasdat/portfolio)
+Córdoba, Argentina · [Portfolio web](https://franco-salas-data.jokeytoast8.chatgpt.site/) · [LinkedIn](https://www.linkedin.com/in/salasfrancoemanuel/) · [Casos de Power BI](https://github.com/fransalasdat/powerbi_portfolio)
